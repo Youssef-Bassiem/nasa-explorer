@@ -1,0 +1,13 @@
+{
+    "rewrites": [
+      {
+        "source": "/rss",
+        "destination": "/api/rss"
+      }, 
+      {
+        "source": "/news",
+        "destination": "/api/news"
+      }
+    ]
+  }
+  
