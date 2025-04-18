@@ -99,7 +99,7 @@ export function NewsSection({ items, setItems }) {
                         </>
                       ) : (
                         <Badge className="break-all" variant="outline">
-                          {article.source.name}
+                          {article.source?.name ?? <span>Nasa.gov</span>}
                         </Badge>
                       )}
                     </div>
